@@ -1,0 +1,7 @@
+__pycache__
+.coverage
+*.pyc
+htmlcov
+*.egg-info
+.venv
+pytest_cache
